@@ -1,0 +1,24 @@
+## Interface: 50400
+## Title: BuffOverlay
+## Notes: Overlays chosen auras on top of raid/party frames.
+## Author: clicket
+## Version: v12.10.4-mop548
+## X-Website: https://github.com/clicketz/buff-overlay
+## X-Port: Modified for MoP 5.4.8 (2026-12-26)
+## DefaultState: Enabled
+## SavedVariables: BuffOverlayDB
+
+Embeds.xml
+
+Init.lua
+Compat.lua
+Glow.lua
+Border.xml
+Locales.xml
+
+Spells\Mists.lua
+
+Helpers.lua
+AddonCompatibility.lua
+BuffOverlay.lua
+Options.lua
